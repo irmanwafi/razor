@@ -1,0 +1,45 @@
+Facial Recognition System
+
+1. Example Situation
+
+* Situation like a company have a facial recognition.
+* And have some sort of display and could be seen by the user.
+
+2. Facial Recognition
+
+Drill-down elements needed:
+
+i) User face
+ii) Database on our dedicated server
+iii) Camera reads and specialized to face recognition
+iv) Display to have Valid/Invalid access
+
+Steps needed:
+
+* A robust neural-network in our dedicated server, so the camera/hardware know our staff and visitor face running 24 Hours in the backend.
+* Focusing on the designing proper logic, sort of coding at the backend to make sure the programs runs seamlessly.
+* On the display, there could be several Front-End dev to design the looks of the display:
+
+  * Face
+  * Time
+  * Access valid or invalid
+  * Showing name that have been registered
+
+Back-end
+
+* Input the name and time into database system to track down employees.
+* Not just on the access door, but this data have an ERD or connectivity.
+* Thus, attendance or any related data can be pull over later on several department such as HR, admin, etc.
+* Some of the systems already handled with proper team to make sure the user interaction don’t have any problem at the door.
+
+3. Coding Structure on the Backend
+
+* Python structure
+* Robust skeleton
+
+Modules: Detection, Alignment, Embeddings, Storage database
+
+1. Data sources detection – Accepts images or Live Videos from camera
+2. Face detection – Detect face in frames like there are bounding box (x,y,z) using classes like Tensorflow
+3. Code on the Face Alignment like eyes – Backend code to crop the face into fixed size to make sure our own database can read it as it have been trained
+4. Embedding face – focus on the neural-network
